@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Découvrez LE PERROQUET PGNEP version 3.2, plateforme de gestion pédagogique de l'école primaire.">
+<title>LE PERROQUET PGNEP 3.2 | Gestion scolaire</title>
+<style>
+:root{--navy:#071b3d;--green:#078b50;--lime:#16b96b;--gold:#ffd34e;--ink:#10213a;--muted:#5b6880}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f3f7fb}
+a{color:inherit}.wrap{max-width:1080px;margin:auto;padding:0 20px}
+header{background:linear-gradient(125deg,#061735,#073e59 65%,#078b50);color:white;padding:54px 0 46px}
+.brand{display:inline-block;background:#ffffff18;border:1px solid #ffffff45;border-radius:30px;padding:8px 15px;font-weight:bold;letter-spacing:.08em}
+h1{font-size:clamp(2.3rem,6vw,4.6rem);line-height:.98;margin:22px 0 12px;font-weight:900}
+h1 span{color:var(--gold)}.subtitle{font-size:clamp(1.05rem,2.5vw,1.35rem);max-width:760px;line-height:1.5;color:#e7f4ff}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;text-decoration:none;padding:14px 20px;border-radius:12px;font-weight:800}
+.btn.gold{background:var(--gold);color:#17223a}.btn.outline{border:1px solid #ffffffa8;color:white}
+main{padding:34px 0 60px}.notice{background:#fff4c9;border-left:5px solid #efb900;padding:15px 18px;border-radius:8px;margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:white;border-radius:18px;padding:24px;box-shadow:0 8px 24px #10213a12}
+h2{font-size:1.65rem;margin:0 0 16px;color:#09254b}.features{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.feature{padding:13px;border:1px solid #e4ebf2;border-radius:12px;font-weight:700}
+.feature small{display:block;color:var(--muted);font-weight:400;margin-top:5px}
+.price{font-size:2.3rem;font-weight:900;color:var(--green);margin:8px 0}
+.old{color:#7d8795;text-decoration:line-through}.saving{color:#087b45;font-weight:800}
+.pricing{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.pricebox{border:2px solid #dceee4;border-radius:16px;padding:20px;background:#fbfffc}
+.pricebox.featured{border-color:#0b9a59;background:#f0fff6}
+.pricebox p{line-height:1.5;color:var(--muted)}
+.contacts{background:var(--navy);color:white;border-radius:18px;padding:24px;margin-top:20px}
+.contacts a{color:#ffe17a;text-decoration:none;font-weight:bold}
+.contactline{display:flex;flex-wrap:wrap;gap:10px 20px;margin:12px 0}
+footer{text-align:center;padding:25px;color:#68758a;font-size:.9rem}
+@media(max-width:720px){.grid,.pricing{grid-template-columns:1fr}.features{grid-template-columns:1fr}header{padding:38px 0}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="brand">PLATEFORME ÉDUCATIVE • VERSION 3.2</div>
+  <h1>LE PERROQUET<br><span>PGNEP</span></h1>
+  <p class="subtitle">La solution numérique pour faciliter la gestion pédagogique de l’école primaire, du CP1 au CM2.</p>
+  <div class="hero-actions">
+   <a class="btn gold" href="https://diomande-system.github.io/leperroquet3.2" target="_blank" rel="noopener">Découvrir la plateforme</a>
+   <a class="btn outline" href="#tarifs">Voir les abonnements</a>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <div class="notice"><strong>Abonnements annuels renouvelables :</strong> chaque accès est valable 12 mois et peut être renouvelé l’année suivante.</div>
+ <section class="card">
+  <h2>Les fonctionnalités</h2>
+  <div class="features">
+   <div class="feature">Gestion des élèves<small>Du CP1 au CM2</small></div>
+   <div class="feature">Notes et moyennes<small>Saisie et calcul des résultats</small></div>
+   <div class="feature">Bulletins scolaires<small>Génération et impression</small></div>
+   <div class="feature">Classements<small>Suivi des performances des élèves</small></div>
+   <div class="feature">Statistiques scolaires<small>Tableaux de bord et visualisation</small></div>
+   <div class="feature">Import / Export<small>Fichiers Excel, CSV et JSON</small></div>
+   <div class="feature">Gestion des comptes<small>Accès selon les profils autorisés</small></div>
+   <div class="feature">Accès multi-supports<small>Ordinateur et smartphone</small></div>
+  </div>
+ </section>
+ <section id="tarifs" style="margin-top:20px">
+  <h2>Nos abonnements</h2>
+  <div class="pricing">
+   <div class="pricebox">
+    <strong>Compte enseignant individuel</strong>
+    <div class="price">1 000 F CFA</div>
+    <strong>par an • 12 mois</strong>
+    <p>Un compte personnel pour un enseignant.</p>
+   </div>
+   <div class="pricebox featured">
+    <strong>Pack établissement</strong>
+    <div class="price">5 000 F CFA</div>
+    <strong>par an • 6 enseignants</strong>
+    <p><span class="old">6 000 F CFA</span> &nbsp; <span class="saving">Économie de 1 000 F CFA</span></p>
+    <p>Six comptes enseignants inclus dans le pack établissement.</p>
+   </div>
+  </div>
+ </section>
+ <section class="contacts">
+  <h2 style="color:white">Demandez des informations ou ouvrez votre compte</h2>
+  <div class="contactline">
+   <a href="tel:+2250140995877">+225 01 40 99 58 77</a>
+   <a href="tel:+2250749237462">+225 07 49 23 74 62</a>
+   <a href="tel:+2250505154169">+225 05 05 15 41 69</a>
+  </div>
+  <p>Plateforme officielle : <a href="https://diomande-system.github.io/leperroquet3.2" target="_blank" rel="noopener">https://diomande-system.github.io/leperroquet3.2</a></p>
+ </section>
+</main>
+<footer>LE PERROQUET PGNEP 3.2 • Le numérique au service de l’école primaire</footer>
+</body>
+</html>
